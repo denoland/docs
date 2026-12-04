@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-09-30
+last_modified: 2026-12-04
 title: Cloud Connections
 description: Learn how to connect Deno Deploy to cloud providers like AWS and Google Cloud Platform without needing to manage credentials.
 oldUrl: /deploy/reference/cloud-connections
@@ -52,9 +52,9 @@ any of these to set up the AWS resources.
 
 - [Using the `deno deploy setup-aws` command from your local machine](#aws%3A-easy-setup-with-deno-deploy-setup-aws)
   (recommended)
-- [Using the `aws` CLI](#setup-aws-cli)
-- [Using the AWS Console](#setup-aws-console)
-- [Using Terraform](#setup-aws-terraform)
+- [Using the `aws` CLI](#aws%3A-using-the-aws-cli)
+- [Using the AWS Console](#aws%3A-using-the-aws-console)
+- [Using Terraform](#aws%3A-using-terraform)
 
 To set up AWS with Deno Deploy, the following resources need to be created
 inside of your AWS account:
@@ -154,11 +154,11 @@ inside of your GCP account:
 This guide contains three guides for setting up these GCP resources. You can use
 any of these to set up the GCP resources.
 
-- [Using the `deno deploy setup-gcp` command from your local machine](#setup-gcp-easy)
+- [Using the `deno deploy setup-gcp` command from your local machine](#gcp%3A-easy-setup-with-deno-deploy-setup-gcp)
   (recommended)
-- [Using the `gcloud` CLI](#setup-gcp-cli)
-- [Using the GCP Console](#setup-gcp-console)
-- [Using Terraform](#setup-gcp-terraform)
+- [Using the `gcloud` CLI](#gcp%3A-using-the-gcloud-cli)
+- [Using the GCP Console](#gcp%3A-using-the-gcp-console)
+- [Using Terraform](#gcp%3A-using-terraform)
 
 After setting up the GCP resources, navigate to the GCP cloud integration setup
 page from the app settings. There you must select the context(s) in which the

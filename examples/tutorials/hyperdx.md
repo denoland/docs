@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-06-15
+last_modified: 2026-12-04
 title: "How to export telemetry data to HyperDX"
 description: "Complete guide to exporting telemetry data with OpenTelemetry and HyperDX. Learn how to configure collectors, visualize traces, logs, metrics, and debug distributed applications effectively."
 url: /examples/hyperdx_tutorial/
@@ -19,8 +19,8 @@ HyperDX to collect and visualize telemetry data.
 In this tutorial, we'll build a simple application and export its telemetry data
 to HyperDX:
 
-- [Set up your chat app](#set-up-your-chat-app)
-- [Set up a Docker collector](#set-up-a-docker-collector)
+- [Set up your chat app](#set-up-the-app)
+- [Set up a Docker collector](#set-up-the-collector)
 - [Generating telemetry data](#generating-telemetry-data)
 - [Viewing telemetry data](#viewing-telemetry-data)
 
