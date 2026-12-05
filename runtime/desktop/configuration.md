@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-06-30
+last_modified: 2026-12-04
 title: "Configuration"
 description: "Configure deno desktop in deno.json: app metadata, icons, deep-link URL schemes, backend selection, output paths, error reporting, and the auto-update server."
 ---
@@ -11,9 +11,10 @@ version, [update Deno](/runtime/reference/cli/upgrade/) to use it.
 
 :::
 
-All configuration for `deno desktop` lives in the `desktop` block in
-`deno.json`. Most fields are optional; a project with no `desktop` block at all
-still compiles, using sensible defaults.
+Desktop-specific settings live in the `desktop` block in `deno.json`. All fields
+are optional. The `compile` block controls
+[which extra files go into the bundle](/runtime/reference/cli/desktop/#files-included-in-the-bundle)
+for both `deno desktop` and `deno compile`.
 
 ## Full example
 
