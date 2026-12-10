@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-02-02
+last_modified: 2026-12-04
 title: "Local Telemetry with tunnel"
 description: "Send telemetry from your local development server using Deno's tunnel feature"
 url: /examples/tunnel_telemetry_tutorial/
@@ -19,7 +19,7 @@ projects with minimal setup using the `--tunnel` flag and Deno Deploy.
 You can use any application that runs a local server. For this tutorial, we'll
 use a simple Svelte app. If you already have a local server application, you can
 skip to
-[#Run your local app with the `--tunnel` flag](#run-your-local-app-with-the--tunnel-flag).
+[#Run your local app with the `--tunnel` flag](#run-your-local-app-with-the---tunnel-flag).
 
 First, set up a new Svelte project:
 
