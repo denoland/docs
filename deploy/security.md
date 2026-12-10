@@ -1,7 +1,7 @@
 ---
-last_modified: 2026-07-08
+last_modified: 2026-12-10
 title: "Security and responsible disclosure"
-description: "How to report security vulnerabilities in Deno Deploy."
+description: "How to report security vulnerabilities in Deno Deploy and in Deno's open source projects."
 oldUrl: /deploy/classic/security/
 ---
 
@@ -16,9 +16,37 @@ research community to address our system security.
 
 ## Reporting a vulnerability
 
-Please email your findings to security@deno.com. We strive to resolve all
-problems as quickly as possible, and are more than happy to play an active role
-in publication of writeups after the problem is resolved.
+Where to send a report depends on what it is about.
+
+### Open source projects
+
+Most of what we build is open source. If you found a vulnerability in one of
+those projects, please open a private security advisory in the project's GitHub
+repository instead of sending an email. Your report goes straight to the
+maintainers of that project, and it stays private until a fix has been released.
+
+- Deno runtime and CLI:
+  [denoland/deno](https://github.com/denoland/deno/security/advisories/new)
+- Deno Standard Library:
+  [denoland/std](https://github.com/denoland/std/security/advisories/new)
+- JSR registry:
+  [jsr-io/jsr](https://github.com/jsr-io/jsr/security/advisories/new)
+
+For any other project, open the **Security** tab of its repository and choose
+**Report a vulnerability**. If the repository does not offer that option, open
+the advisory on
+[denoland/deno](https://github.com/denoland/deno/security/advisories/new) and
+say which project it concerns.
+
+### Deno Deploy and other hosted services
+
+Our hosted services have no public repository to report against. If you found a
+vulnerability in Deno Deploy or another service we run, please email your
+findings to security@deno.com.
+
+We strive to resolve all problems as quickly as possible, and are more than
+happy to play an active role in publication of writeups after the problem is
+resolved.
 
 ## Please do the following:
 

@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-06-17
+last_modified: 2026-12-10
 title: "Security and permissions"
 description: "A guide to Deno's security model: secure-by-default execution, the permission sandbox, evaluating and executing untrusted code, and the permission broker. See the Permissions reference for the flags."
 ---
@@ -267,3 +267,12 @@ Example message flow:
 -> req {"v":1,"pid":10234,"id":5,"datetime":"2025-01-01T00:00:04.000Z","permission":"env","value":null}
 <- res {"id":5,"result":"deny","reason":"Environment access is denied."}
 ```
+
+## Reporting a vulnerability
+
+If you believe you have found a security vulnerability in Deno, please do not
+open a public issue. Instead, open a private
+[security advisory](https://github.com/denoland/deno/security/advisories/new) on
+GitHub. See
+[Security and responsible disclosure](/deploy/security/#reporting-a-vulnerability)
+for where to report issues in our other projects and services.
