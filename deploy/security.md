@@ -42,11 +42,12 @@ say which project it concerns.
 
 Our hosted services have no public repository to report against. If you found a
 vulnerability in Deno Deploy or another service we run, please email your
-findings to security@deno.com.
+findings to security@deno.com. This address is for hosted services only.
 
-We strive to resolve all problems as quickly as possible, and are more than
-happy to play an active role in publication of writeups after the problem is
-resolved.
+## Bug bounty
+
+We do not have a bug bounty program and do not pay rewards for vulnerability
+reports.
 
 ## Please do the following:
 
