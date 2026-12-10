@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-06-27
+last_modified: 2026-12-04
 title: "deno desktop"
 openGraphLayout: "/open_graph/cli-commands.jsx"
 openGraphTitle: "deno desktop"
@@ -63,9 +63,31 @@ deno desktop --output ./dist/MyApp.dmg main.ts
 ```
 
 Use `--icon` to set the application icon (`.ico` on Windows, `.icns` or `.png`
-on macOS), and `--include` / `--exclude` to add or remove files from the
-compiled binary. These can also be configured in `deno.json`; see
+on macOS). For per-platform icons and output paths in `deno.json`, see
 [Configuration](/runtime/desktop/configuration/).
+
+## Files included in the bundle
+
+Use `--include` for files the compiler cannot discover through imports, such as
+an image directory or a data file read at runtime. Use `--exclude` to omit files
+or directories from the bundle by path.
+
+```sh
+deno desktop --include ./assets --exclude assets/fixtures main.ts
+```
+
+Both `deno desktop` and [`deno compile`](/runtime/reference/cli/compile/) read
+`compile.include` and `compile.exclude` from `deno.json`. For each build, the
+command-line flags add to these lists.
+
+```jsonc title="deno.json"
+{
+  "compile": {
+    "include": ["./assets"],
+    "exclude": ["assets/fixtures"]
+  }
+}
+```
 
 ## Cross-compilation
 
@@ -78,8 +100,10 @@ deno desktop --target aarch64-apple-darwin main.ts
 deno desktop --all-targets main.ts
 ```
 
-See [Distribution](/runtime/desktop/distribution/) for the supported target
-triples and output formats.
+Choose the target on the command line for each build. Both `deno desktop` and
+`deno compile` accept `--target` for a single target. `--all-targets` is
+specific to `deno desktop`. See [Distribution](/runtime/desktop/distribution/)
+for the supported target triples and output formats.
 
 ## Development
 
