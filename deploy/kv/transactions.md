@@ -1,5 +1,5 @@
 ---
-last_modified: 2025-10-07
+last_modified: 2026-12-01
 title: "Transactions"
 oldUrl:
   - /runtime/manual/runtime/kv/transactions/
@@ -104,6 +104,8 @@ certain limits with the Deno KV transaction API:
 - **Max total size of an atomic operation**: 800 KiB. This includes all keys and
   values in checks and mutations, and encoding overhead counts toward this limit
   as well.
-- **Max total size of keys**: 90 KiB. This includes all keys in checks and
-  mutations, and encoding overhead counts toward this limit as well.
+- **Max total size of keys**: 80 KiB. This counts the keys of mutations that
+  write a value (`set`, `sum`, `min`, `max`); keys in checks and deletes only
+  count toward the total size of the atomic operation. Encoding overhead counts
+  toward this limit as well.
 - **Max watched keys per `kv.watch()`**：10

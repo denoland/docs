@@ -1,5 +1,5 @@
 ---
-last_modified: 2025-10-07
+last_modified: 2026-12-01
 title: "Operations"
 oldUrl:
   - /runtime/manual/runtime/kv/operations/
@@ -116,11 +116,12 @@ console.log(users[0]); // { key: ["users", "alex"], value: "alex", versionstamp:
 ```
 
 The list operation reads data from the store in batches. The size of each batch
-can be controlled using the `batchSize` option. The default batch size is 500
-keys. Data within a batch is read in a single snapshot read, so the values are
-consistent with each other. Consistency modes apply to each batch of data read.
-Across batches, data is not consistent. The borders between batches is not
-visible from the API as the iterator returns individual keys.
+can be controlled using the `batchSize` option. The default batch size is 100
+keys, or the `limit` if one is set (up to 500 keys). Data within a batch is read
+in a single snapshot read, so the values are consistent with each other.
+Consistency modes apply to each batch of data read. Across batches, data is not
+consistent. The borders between batches is not visible from the API as the
+iterator returns individual keys.
 
 The list operation can be performed in reverse order by setting the `reverse`
 option to `true`. This will return the keys in lexicographically descending
