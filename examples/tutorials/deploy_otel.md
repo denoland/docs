@@ -1,5 +1,5 @@
 ---
-last_modified: 2025-09-29
+last_modified: 2026-12-26
 title: "Monitor your app with OpenTelemetry and Deno Deploy"
 description: "A step-by-step tutorial for adding custom OpenTelemetry instrumentation to your Deno Deploy application."
 url: /examples/deploy_otel_tutorial/
@@ -343,7 +343,7 @@ Now let's explore the observability data collected by Deno Deploy:
    - Child spans for database operations
    - The span for parsing the request body
 
-   ![Trace waterfall view](./images/otel_trace.png)
+   ![Trace waterfall view](images/early-access/otel_trace.png)
 
 3. Click on individual spans to see their details:
    - Duration and timing information
