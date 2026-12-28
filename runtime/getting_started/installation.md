@@ -1,6 +1,6 @@
 ---
-last_modified: 2026-07-09
-title: Installation
+last_modified: 2026-12-28
+title: "Installation"
 description: "A Guide to installing Deno on different operating systems. Includes instructions for Windows, macOS, and Linux using various package managers, manual installation methods, and Docker containers."
 oldUrl:
   - /runtime/manual/fundamentals/installation
@@ -77,7 +77,8 @@ nix-shell -p deno
 1709 and up, due to requiring
 [IsWow64Process2](https://learn.microsoft.com/en-us/windows/win32/api/wow64apiset/nf-wow64apiset-iswow64process2).
 
-Using PowerShell (Windows):
+In PowerShell, `irm` downloads the Windows installer from
+`https://deno.land/install.ps1` and `iex` runs it.
 
 ```powershell
 irm https://deno.land/install.ps1 | iex
