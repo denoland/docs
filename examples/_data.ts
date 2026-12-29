@@ -1077,6 +1077,12 @@ export const items = [
     category: "AI",
   },
   {
+    title: "Read an MCP resource over Streamable HTTP",
+    href: "/examples/mcp_read_resource/",
+    type: "example",
+    category: "AI",
+  },
+  {
     title: "Connect to an MCP server from a client",
     href: "/examples/mcp_client/",
     type: "example",
