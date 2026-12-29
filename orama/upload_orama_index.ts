@@ -169,6 +169,8 @@ async function uploadDocuments(
         ((successful / documents.length) * 100).toFixed(1)
       }%`,
     );
+
+    if (failed > 0) Deno.exit(1);
   } catch (error) {
     console.error("❌ Error during upload:", error);
     throw error;
@@ -298,6 +300,7 @@ async function main() {
 
   // Upload documents
   await uploadDocuments(config, documents, options);
+  if (options.dryRun) return;
 
   console.log("\nUpload process completed!");
   console.log("Index has been updated and is now live!");
