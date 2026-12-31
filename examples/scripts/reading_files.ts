@@ -6,10 +6,10 @@
  * @resource {https://docs.deno.com/api/deno/~/Deno.readFile} Doc: Deno.readFile
  * @resource {https://docs.deno.com/api/deno/~/Deno.open} Doc: Deno.open
  * @resource {https://docs.deno.com/api/deno/~/Deno.FsFile} Doc: Deno.FsFile
+ * @resource {https://docs.deno.com/examples/node_readline/} Example: Read a file line by line
  * @group File System
  *
- * Many applications need to read files from disk. Deno provides a simple
- * interface for reading files.
+ * Read a whole file as bytes or text, or read a range of bytes.
  */
 
 // The easiest way to read a file is to just read the entire contents into

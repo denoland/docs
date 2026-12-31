@@ -7,10 +7,8 @@
  * @resource {https://docs.deno.com/examples/reading_stdin/} Example: Read from stdin
  * @group System
  *
- * The node:readline module reads a stream one line at a time, no matter
- * how the bytes are chunked, and it powers interactive prompts in many
- * Node.js programs. Deno supports it out of the box. This example
- * processes a file line by line and asks a question on the terminal.
+ * Read a log file line by line and count GET requests with node:readline.
+ * When run in a terminal, this example also prompts for your name.
  */
 
 // We write a small file to read back, so the example is self contained.
