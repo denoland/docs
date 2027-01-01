@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-06-17
+last_modified: 2027-01-01
 title: "deno lint"
 oldUrl:
   - /runtime/tools/linter/
@@ -76,7 +76,8 @@ Customize which rules are active in your `deno.json`:
 }
 ```
 
-- **`tags`** — rule sets to enable. Available tags: `recommended`, `fresh`
+- **`tags`** — rule sets to enable. Available tags: `recommended`, `fresh`,
+  `react`, `jsx`, `jsr`, and `workspace`.
 - **`include`** — additional individual rules to enable
 - **`exclude`** — rules to disable even if included by a tag
 
